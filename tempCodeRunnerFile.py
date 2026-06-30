@@ -1,7 +1,0 @@
-1. Index finger      = Move",
-        "2. Tips close  = L-Click",
-        "3. Tips spread = Scroll",
-        "4. Middle only   = R-Click",
-        "5. Index+Pinky   = Dbl-Click",
-        "6. Index finger  = Drag",
-        "7. All five fingers = Screenshot",
